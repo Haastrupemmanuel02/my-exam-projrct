@@ -1,0 +1,117 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+body{
+    width:100%;
+    margin:auto;
+    padding: 20px;
+}
+.logo{
+    display: inline;
+}
+.header{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background-color: #fffff1;
+    height: 60px;
+}
+a{
+    color: black;
+
+}
+.sign-in{
+    display: flex;
+    gap: 7px;
+    margin-left: 330px;
+}
+.cart{
+    display: flex;
+    gap: 7px;
+}
+.clear{
+    background-color: brown;
+    display: inline;
+}
+.text{
+    justify-content: space-around;
+    background-color: rgb(216, 216, 255);
+    padding: 20px;
+    width: 100%;
+    display: flex;
+}
+.rain{
+    display: flex;
+    gap: 10px;
+    margin-top: -100;
+    position: sticky;
+    
+}
+button{
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+input type{
+    width: ;
+}
+.banner{
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 10px;
+}
+.image{
+    width:100%;
+    position: relative;
+}
+h2{
+    margin-top: -10px;
+}
+span{
+    display:inline-block;
+}
+ul li{
+    list-style-type: none;
+    display: inline;
+    padding: 35px;
+}
+ul{
+    padding: 20px;
+}
+ul li a{
+    text-decoration: none;
+}
+ul li a:hover{
+    background-color: azure;
+}
+.nav{
+    justify-content: center;
+    padding: 15px;
+    display: flex;
+    gap: 50px;
+
+}
+button{
+    width:60%;
+
+}
+h3{
+    text-align: center;
+    margin-top: 20px;
+}
+.shop{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    height: 100px;
+}
+@media only screen and (maxwidth: 600px){
+    body{
+        background-color: lightblue;
+    }
+}
